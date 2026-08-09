@@ -17,7 +17,7 @@ st.set_page_config(
 # MODEL CONFIGURATION
 # --------------------------------------------------
 
-MODEL_NAME = "YOUR_HUGGINGFACE_MODEL_NAME"
+MODEL_NAME = "Minahil-BSCS/urdu-eng-xlm-roberta"
 
 LABELS = {
     0: "URD",
