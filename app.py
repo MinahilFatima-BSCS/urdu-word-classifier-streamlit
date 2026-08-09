@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 import torch
 from transformers import AutoTokenizer, AutoModelForTokenClassification
@@ -185,4 +184,3 @@ if st.button("Classify Words"):
             st.error(
                 f"An error occurred while loading or using the model: {e}"
             )
-```
